@@ -1,4 +1,4 @@
-# Cabbi World — React + Vite Web Application
+# cabi-World — Cabbi World React + Vite Web Application
 
 Modern React 19 + Vite frontend web application located in `vite-project/`.
 
@@ -14,3 +14,6 @@ cd vite-project
 npm install
 npm run dev
 ```
+
+---
+Author: **Muhammad Rashid** ([@rashidkhandev](https://github.com/rashidkhandev))
